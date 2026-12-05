@@ -1,0 +1,1144 @@
+{
+ "palette": {
+  "bloodDark": {
+   "uv": [
+    0.109375,
+    0.046875
+   ],
+   "rgb": "#73262a"
+  },
+  "bloodBright": {
+   "uv": [
+    0.859375,
+    0.265625
+   ],
+   "rgb": "#b8322a"
+  },
+  "bloodDeep": {
+   "uv": [
+    0.421875,
+    0.265625
+   ],
+   "rgb": "#2f2722"
+  },
+  "flesh": {
+   "uv": [
+    0.296875,
+    0.046875
+   ],
+   "rgb": "#d8717f"
+  },
+  "bone": {
+   "uv": [
+    0.203125,
+    0.078125
+   ],
+   "rgb": "#f1e6c5"
+  },
+  "brass": {
+   "uv": [
+    0.734375,
+    0.171875
+   ],
+   "rgb": "#c9a24a"
+  }
+ },
+ "Soldier_Rifleman": {
+  "armL": [
+   {
+    "bone": "LeftLowerArm",
+    "gib": "Gib_Soldier_Rifleman_ArmL_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "LeftUpperArm",
+     "pos": [
+      -0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "LeftUpperArm",
+    "gib": "Gib_Soldier_Rifleman_ArmL_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "armR": [
+   {
+    "bone": "RightLowerArm",
+    "gib": "Gib_Soldier_Rifleman_ArmR_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "RightUpperArm",
+     "pos": [
+      0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "RightUpperArm",
+    "gib": "Gib_Soldier_Rifleman_ArmR_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      -0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      -0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "legL": [
+   {
+    "bone": "LeftLowerLeg",
+    "gib": "Gib_Soldier_Rifleman_LegL_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "LeftUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "gib": "Gib_Soldier_Rifleman_LegL_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "legR": [
+   {
+    "bone": "RightLowerLeg",
+    "gib": "Gib_Soldier_Rifleman_LegR_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "RightUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "RightUpperLeg",
+    "gib": "Gib_Soldier_Rifleman_LegR_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      -0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      -0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "head": [
+   {
+    "bone": "Head",
+    "gib": "Gib_Soldier_Rifleman_Head",
+    "stump": "Stump_Neck",
+    "cap": {
+     "parent": "Neck",
+     "pos": [
+      0.0,
+      0.152,
+      -0.006
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0536
+    }
+   }
+  ]
+ },
+ "Soldier_Desert": {
+  "armL": [
+   {
+    "bone": "LeftLowerArm",
+    "gib": "Gib_Soldier_Desert_ArmL_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "LeftUpperArm",
+     "pos": [
+      -0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "LeftUpperArm",
+    "gib": "Gib_Soldier_Desert_ArmL_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "armR": [
+   {
+    "bone": "RightLowerArm",
+    "gib": "Gib_Soldier_Desert_ArmR_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "RightUpperArm",
+     "pos": [
+      0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "RightUpperArm",
+    "gib": "Gib_Soldier_Desert_ArmR_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      -0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      -0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "legL": [
+   {
+    "bone": "LeftLowerLeg",
+    "gib": "Gib_Soldier_Desert_LegL_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "LeftUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "gib": "Gib_Soldier_Desert_LegL_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "legR": [
+   {
+    "bone": "RightLowerLeg",
+    "gib": "Gib_Soldier_Desert_LegR_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "RightUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "RightUpperLeg",
+    "gib": "Gib_Soldier_Desert_LegR_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      -0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      -0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "head": [
+   {
+    "bone": "Head",
+    "gib": "Gib_Soldier_Desert_Head",
+    "stump": "Stump_Neck",
+    "cap": {
+     "parent": "Neck",
+     "pos": [
+      0.0,
+      0.152,
+      -0.006
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0536
+    }
+   }
+  ]
+ },
+ "Soldier_Officer": {
+  "armL": [
+   {
+    "bone": "LeftLowerArm",
+    "gib": "Gib_Soldier_Officer_ArmL_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "LeftUpperArm",
+     "pos": [
+      -0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "LeftUpperArm",
+    "gib": "Gib_Soldier_Officer_ArmL_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "armR": [
+   {
+    "bone": "RightLowerArm",
+    "gib": "Gib_Soldier_Officer_ArmR_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "RightUpperArm",
+     "pos": [
+      0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "RightUpperArm",
+    "gib": "Gib_Soldier_Officer_ArmR_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      -0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      -0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "legL": [
+   {
+    "bone": "LeftLowerLeg",
+    "gib": "Gib_Soldier_Officer_LegL_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "LeftUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "gib": "Gib_Soldier_Officer_LegL_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "legR": [
+   {
+    "bone": "RightLowerLeg",
+    "gib": "Gib_Soldier_Officer_LegR_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "RightUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "RightUpperLeg",
+    "gib": "Gib_Soldier_Officer_LegR_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      -0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      -0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "head": [
+   {
+    "bone": "Head",
+    "gib": "Gib_Soldier_Officer_Head",
+    "stump": "Stump_Neck",
+    "cap": {
+     "parent": "Neck",
+     "pos": [
+      0.0,
+      0.152,
+      -0.006
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0536
+    }
+   }
+  ]
+ },
+ "Insurgent_Fighter": {
+  "armL": [
+   {
+    "bone": "LeftLowerArm",
+    "gib": "Gib_Insurgent_Fighter_ArmL_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "LeftUpperArm",
+     "pos": [
+      -0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "LeftUpperArm",
+    "gib": "Gib_Insurgent_Fighter_ArmL_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "armR": [
+   {
+    "bone": "RightLowerArm",
+    "gib": "Gib_Insurgent_Fighter_ArmR_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "RightUpperArm",
+     "pos": [
+      0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "RightUpperArm",
+    "gib": "Gib_Insurgent_Fighter_ArmR_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      -0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      -0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "legL": [
+   {
+    "bone": "LeftLowerLeg",
+    "gib": "Gib_Insurgent_Fighter_LegL_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "LeftUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "gib": "Gib_Insurgent_Fighter_LegL_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "legR": [
+   {
+    "bone": "RightLowerLeg",
+    "gib": "Gib_Insurgent_Fighter_LegR_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "RightUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "RightUpperLeg",
+    "gib": "Gib_Insurgent_Fighter_LegR_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      -0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      -0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "head": [
+   {
+    "bone": "Head",
+    "gib": "Gib_Insurgent_Fighter_Head",
+    "stump": "Stump_Neck",
+    "cap": {
+     "parent": "Neck",
+     "pos": [
+      0.0,
+      0.152,
+      -0.006
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0536
+    }
+   }
+  ]
+ },
+ "Insurgent_Leader": {
+  "armL": [
+   {
+    "bone": "LeftLowerArm",
+    "gib": "Gib_Insurgent_Leader_ArmL_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "LeftUpperArm",
+     "pos": [
+      -0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "LeftUpperArm",
+    "gib": "Gib_Insurgent_Leader_ArmL_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "armR": [
+   {
+    "bone": "RightLowerArm",
+    "gib": "Gib_Insurgent_Leader_ArmR_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "RightUpperArm",
+     "pos": [
+      0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "RightUpperArm",
+    "gib": "Gib_Insurgent_Leader_ArmR_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      -0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      -0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "legL": [
+   {
+    "bone": "LeftLowerLeg",
+    "gib": "Gib_Insurgent_Leader_LegL_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "LeftUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "gib": "Gib_Insurgent_Leader_LegL_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "legR": [
+   {
+    "bone": "RightLowerLeg",
+    "gib": "Gib_Insurgent_Leader_LegR_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "RightUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "RightUpperLeg",
+    "gib": "Gib_Insurgent_Leader_LegR_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      -0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      -0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "head": [
+   {
+    "bone": "Head",
+    "gib": "Gib_Insurgent_Leader_Head",
+    "stump": "Stump_Neck",
+    "cap": {
+     "parent": "Neck",
+     "pos": [
+      0.0,
+      0.152,
+      -0.006
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0536
+    }
+   }
+  ]
+ },
+ "Insurgent_Scout": {
+  "armL": [
+   {
+    "bone": "LeftLowerArm",
+    "gib": "Gib_Insurgent_Scout_ArmL_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "LeftUpperArm",
+     "pos": [
+      -0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "LeftUpperArm",
+    "gib": "Gib_Insurgent_Scout_ArmL_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "armR": [
+   {
+    "bone": "RightLowerArm",
+    "gib": "Gib_Insurgent_Scout_ArmR_Lower",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "RightUpperArm",
+     "pos": [
+      0.002,
+      0.298,
+      0.0
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0509
+    }
+   },
+   {
+    "bone": "RightUpperArm",
+    "gib": "Gib_Insurgent_Scout_ArmR_Upper",
+    "stump": "Stump_Arm",
+    "cap": {
+     "parent": "Chest",
+     "pos": [
+      -0.1726,
+      0.1778,
+      0.0
+     ],
+     "dir": [
+      -0.9578,
+      0.2873,
+      0.0
+     ],
+     "radius": 0.0605
+    }
+   }
+  ],
+  "legL": [
+   {
+    "bone": "LeftLowerLeg",
+    "gib": "Gib_Insurgent_Scout_LegL_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "LeftUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "gib": "Gib_Insurgent_Scout_LegL_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "legR": [
+   {
+    "bone": "RightLowerLeg",
+    "gib": "Gib_Insurgent_Scout_LegR_Lower",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "RightUpperLeg",
+     "pos": [
+      0.0,
+      0.439,
+      0.0002
+     ],
+     "dir": [
+      0.0,
+      0.9989,
+      0.0465
+     ],
+     "radius": 0.0662
+    }
+   },
+   {
+    "bone": "RightUpperLeg",
+    "gib": "Gib_Insurgent_Scout_LegR_Upper",
+    "stump": "Stump_Leg",
+    "cap": {
+     "parent": "Hips",
+     "pos": [
+      -0.1425,
+      -0.1244,
+      0.0
+     ],
+     "dir": [
+      -0.4104,
+      -0.9119,
+      0.0
+     ],
+     "radius": 0.1012
+    }
+   }
+  ],
+  "head": [
+   {
+    "bone": "Head",
+    "gib": "Gib_Insurgent_Scout_Head",
+    "stump": "Stump_Neck",
+    "cap": {
+     "parent": "Neck",
+     "pos": [
+      0.0,
+      0.152,
+      -0.006
+     ],
+     "dir": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "radius": 0.0536
+    }
+   }
+  ]
+ }
+}

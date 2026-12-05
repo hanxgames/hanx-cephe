@@ -1,0 +1,7 @@
+gun_* : Still North Media, "Free Firearm Sound Library" - CC0 (public domain).
+boom_*, collapse, brk_*, rubble, settle : Red Library sound effects (USC archive, digitized by Craig Smith) - CC0 (public domain).
+Cut, level-matched and encoded by tools/build-audio.mjs; every other sound is synthesized in src/client/audio.
+Sources (archive.org):
+https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media
+https://archive.org/details/Red_Library_Explosions
+https://archive.org/details/Red_Library_Crashes

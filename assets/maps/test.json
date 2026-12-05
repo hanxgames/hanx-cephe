@@ -1,0 +1,65 @@
+{
+  "name": "Test",
+  "size": 120,
+  "terrain": {
+    "seed": 7,
+    "amp": 3,
+    "flat": [[-46, 0, 22], [47, 0, 18], [0, 0, 26], [22, -26, 5, 4], [-24, 24, 7]]
+  },
+  "bases": [
+    [[-42, -6, 90], [-42, -3, 90], [-42, 0, 90], [-42, 3, 90], [-44, -5, 90], [-44, 5, 90]],
+    [[44, -6, -90], [44, -3, -90], [44, 0, -90], [44, 3, -90], [46, -5, -90], [46, 5, -90]]
+  ],
+  "points": [
+    ["A", "Karakol", -28, -14],
+    ["B", "Apartman", 0, 38],
+    ["C", "Meydan", 0, 0],
+    ["D", "Kuyu", 0, -34],
+    ["E", "Benzinlik", 28, 12]
+  ],
+  "objects": [
+    ["Building_Barracks", -48, -20, 0],
+    ["Building_Command_HQ", -48, 18, 0],
+    ["Building_Watchtower", -34, -32, 90],
+    ["Fort_Hesco_Wall_4m", -34, -10, 90],
+    ["Fort_Hesco_Wall_4m", -34, 10, 90],
+    ["Vehicle_MRAP", -38, 2, 0],
+    ["Vehicle_Military_Truck", -54, 0, 0],
+    ["Prop_Military_Crate_Stack", -40, -10, 0],
+
+    ["Building_Field_Tent_Large", 48, -18, 0],
+    ["Building_Field_Tent_Small", 50, 16, 90],
+    ["Vehicle_Technical_MG", 38, 8, 200],
+    ["Vehicle_Insurgent_Armored_Truck", 54, 0, 0],
+    ["Prop_Tire_Barricade", 36, -8, 90],
+    ["Fort_Sandbag_Wall", 35, 0, 90],
+    ["Prop_Oil_Drum_Stack", 42, -28, 0],
+    ["Prop_Barrel_Fire", 42, 10, 0, {"nc": 1}],
+
+    ["Ruin_House_Two_Story", -9, -12, 0],
+    ["Ruin_Shop_Front", 9, -12, 180],
+    ["Ruin_Apartment_Block", 0, 22, 180],
+    ["Ruin_Burned_House", -15, 8, 90],
+    ["Ruin_House_Small_A", 15, 8, -90],
+    ["Ruin_Wall_Section_Broken", 0, -4, 0],
+    ["Debris_Burned_Car", 5, 3, 30],
+    ["Debris_Rubble_Pile_Large", -5, 4, 0],
+    ["Ruin_Water_Tower", 22, -26, 0],
+    ["Fort_Sandbag_Bunker", -22, -2, 90],
+    ["Fort_Concrete_Pillbox", 24, 0, -90],
+    ["Vehicle_Main_Battle_Tank", -24, 24, 30],
+    ["Debris_Burned_Truck", 26, 26, 120],
+    ["Fort_Tank_Trap", -10, -30, 0],
+
+    ["Tree_Pine", -54, -50, 0],
+    ["Tree_Oak", -20, -48, 40],
+    ["Tree_Spruce", 10, -50, 0],
+    ["Tree_Pine", 52, -48, 120],
+    ["Tree_Oak", -50, 50, 200],
+    ["Tree_Spruce", -8, 52, 0],
+    ["Tree_Pine", 30, 50, 60],
+    ["Tree_Dead", 54, 40, 15],
+    ["Rock_Large", -28, -40, 30],
+    ["Bush_Large", 12, 44, 0, {"nc": 1}]
+  ]
+}
