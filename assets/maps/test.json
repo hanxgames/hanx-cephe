@@ -61,5 +61,43 @@
     ["Tree_Dead", 54, 40, 15],
     ["Rock_Large", -28, -40, 30],
     ["Bush_Large", 12, 44, 0, {"nc": 1}]
-  ]
+  ],
+  "floors": [{"y": -0.38}],
+  "doors": [
+    {"id": "d1", "x": -20, "y": -0.38, "z": -4, "yaw": 0, "kind": "wood"},
+    {"id": "d2", "x": 14, "y": -0.38, "z": -14, "yaw": 90, "kind": "metal", "locked": true}
+  ],
+  "stairs": [],
+  "mission": {
+    "name": "Test Operasyonu",
+    "entries": [
+      {"id": "front", "name": "Ön kapı", "x": -24, "y": -0.44, "z": 0, "yaw": 90},
+      {"id": "back", "name": "Servis kapısı", "x": 20, "y": -0.89, "z": -20, "yaw": -45}
+    ],
+    "suspects": [
+      {"x": -3, "y": -0.38, "z": -8, "yaw": 180, "room": "yard"},
+      {"x": 6, "y": -0.38, "z": -2, "yaw": -90, "room": "yard"},
+      {"x": -11, "y": -0.38, "z": -2, "yaw": 90, "room": "yard"},
+      {"x": 11, "y": -0.38, "z": -3, "yaw": -90, "room": "yard"},
+      {"x": -6, "y": -0.38, "z": 14, "yaw": 180, "room": "yard"},
+      {"x": 8, "y": -0.38, "z": 16, "yaw": 180, "room": "yard"}
+    ],
+    "civilians": [
+      {"x": -2, "y": -0.38, "z": 6, "yaw": 0, "room": "yard"},
+      {"x": 12, "y": -0.38, "z": -18, "yaw": 45, "room": "yard"}
+    ],
+    "hostages": [
+      {"x": -18, "y": -0.38, "z": -12, "yaw": 0, "room": "r1", "guards": [{"x": -16, "y": -0.38, "z": -10, "yaw": -135}]},
+      {"x": -17, "y": -0.38, "z": -14, "yaw": 0, "room": "r1", "guards": [{"x": -19, "y": -0.38, "z": -9, "yaw": 160}]}
+    ],
+    "evidence": [
+      {"x": 2, "y": -0.38, "z": -10, "kind": "cash"},
+      {"x": -8, "y": -0.38, "z": 6, "kind": "drugs"},
+      {"x": 12, "y": -0.38, "z": 4, "kind": "laptop"}
+    ],
+    "rooms": [
+      {"id": "yard", "name": "Meydan", "floor": 0, "x0": -14, "z0": -20, "x1": 16, "z1": 20},
+      {"id": "r1", "name": "Rehine odası", "floor": 0, "x0": -22, "z0": -16, "x1": -14, "z1": -8}
+    ]
+  }
 }

@@ -4,6 +4,13 @@
   "emissive": "tex/hanx_palette_emission.png",
   "mr": "tex/hanx_palette_mr.png"
  },
+ "palettes": {
+  "swat": {
+   "base": "tex/swat_hanx_palette.png",
+   "emissive": "tex/hanx_palette_emission.png",
+   "mr": "tex/hanx_palette_mr.png"
+  }
+ },
  "models": {
   "Soldier_Rifleman": {
    "file": "models/Soldier_Rifleman.glb",
@@ -2164,6 +2171,1264 @@
    ],
    "tris": 92,
    "skinned": false
+  },
+  "Kit_Wall_In_House": {
+   "file": "models/Kit_Wall_In_House.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.07
+   ],
+   "max": [
+    1,
+    3,
+    0.07
+   ],
+   "tris": 18,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_In_Door_House": {
+   "file": "models/Kit_Wall_In_Door_House.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.09
+   ],
+   "max": [
+    1,
+    3,
+    0.09
+   ],
+   "tris": 68,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_In_Office": {
+   "file": "models/Kit_Wall_In_Office.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.07
+   ],
+   "max": [
+    1,
+    3,
+    0.07
+   ],
+   "tris": 18,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_In_Door_Office": {
+   "file": "models/Kit_Wall_In_Door_Office.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.09
+   ],
+   "max": [
+    1,
+    3,
+    0.09
+   ],
+   "tris": 68,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_In_Concrete": {
+   "file": "models/Kit_Wall_In_Concrete.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.07
+   ],
+   "max": [
+    1,
+    3,
+    0.07
+   ],
+   "tris": 18,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_In_Door_Concrete": {
+   "file": "models/Kit_Wall_In_Door_Concrete.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.09
+   ],
+   "max": [
+    1,
+    3,
+    0.09
+   ],
+   "tris": 68,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_Ex": {
+   "file": "models/Kit_Wall_Ex.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.1
+   ],
+   "max": [
+    1,
+    3,
+    0.1
+   ],
+   "tris": 18,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_Ex_Window": {
+   "file": "models/Kit_Wall_Ex_Window.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.15
+   ],
+   "max": [
+    1,
+    3,
+    0.15
+   ],
+   "tris": 68,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Wall_Ex_Door": {
+   "file": "models/Kit_Wall_Ex_Door.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.12
+   ],
+   "max": [
+    1,
+    3,
+    0.12
+   ],
+   "tris": 68,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Post": {
+   "file": "models/Kit_Post.glb",
+   "cat": "building",
+   "min": [
+    -0.1,
+    0,
+    -0.1
+   ],
+   "max": [
+    0.1,
+    3,
+    0.1
+   ],
+   "tris": 26,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Slab_Wood": {
+   "file": "models/Kit_Slab_Wood.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    0.2,
+    2
+   ],
+   "tris": 42,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Slab_Carpet": {
+   "file": "models/Kit_Slab_Carpet.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    0.2,
+    2
+   ],
+   "tris": 12,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Slab_Tile": {
+   "file": "models/Kit_Slab_Tile.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    0.2,
+    2
+   ],
+   "tris": 42,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Slab_Office": {
+   "file": "models/Kit_Slab_Office.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    0.2,
+    2
+   ],
+   "tris": 42,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Slab_Concrete": {
+   "file": "models/Kit_Slab_Concrete.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    0.2,
+    2
+   ],
+   "tris": 18,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Roof_Slab": {
+   "file": "models/Kit_Roof_Slab.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    0.2,
+    2
+   ],
+   "tris": 18,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Parapet": {
+   "file": "models/Kit_Parapet.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.14
+   ],
+   "max": [
+    1,
+    1.08,
+    0.14
+   ],
+   "tris": 20,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Stair_U": {
+   "file": "models/Kit_Stair_U.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    2,
+    4.125,
+    2
+   ],
+   "tris": 104,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Stair_U_Col": {
+   "file": "models/Kit_Stair_U_Col.glb",
+   "cat": "building",
+   "min": [
+    -2,
+    -0.01,
+    -2
+   ],
+   "max": [
+    2,
+    3.2,
+    2
+   ],
+   "tris": 18,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Railing": {
+   "file": "models/Kit_Railing.glb",
+   "cat": "building",
+   "min": [
+    -1,
+    0,
+    -0.025
+   ],
+   "max": [
+    1,
+    1,
+    0.025
+   ],
+   "tris": 36,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Door_Wood": {
+   "file": "models/Kit_Door_Wood.glb",
+   "cat": "building",
+   "min": [
+    0.005,
+    0.01,
+    -0.085
+   ],
+   "max": [
+    0.995,
+    2.095,
+    0.085
+   ],
+   "tris": 38,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Door_Metal": {
+   "file": "models/Kit_Door_Metal.glb",
+   "cat": "building",
+   "min": [
+    0.005,
+    0.01,
+    -0.085
+   ],
+   "max": [
+    0.995,
+    2.095,
+    0.085
+   ],
+   "tris": 38,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Door_Ex": {
+   "file": "models/Kit_Door_Ex.glb",
+   "cat": "building",
+   "min": [
+    0.005,
+    0.01,
+    -0.085
+   ],
+   "max": [
+    1.195,
+    2.195,
+    0.085
+   ],
+   "tris": 38,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kit_Lamp_Ceiling": {
+   "file": "models/Kit_Lamp_Ceiling.glb",
+   "cat": "building",
+   "min": [
+    -0.3,
+    -0.06,
+    -0.3
+   ],
+   "max": [
+    0.3,
+    0,
+    0.3
+   ],
+   "tris": 10,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Sofa": {
+   "file": "models/Sofa.glb",
+   "cat": "prop",
+   "min": [
+    -1,
+    0,
+    -0.45
+   ],
+   "max": [
+    1,
+    0.86,
+    0.45
+   ],
+   "tris": 304,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Armchair": {
+   "file": "models/Armchair.glb",
+   "cat": "prop",
+   "min": [
+    -0.475,
+    0,
+    -0.45
+   ],
+   "max": [
+    0.475,
+    0.86,
+    0.45
+   ],
+   "tris": 248,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Coffee_Table": {
+   "file": "models/Coffee_Table.glb",
+   "cat": "prop",
+   "min": [
+    -0.55,
+    0,
+    -0.3
+   ],
+   "max": [
+    0.55,
+    0.51,
+    0.3
+   ],
+   "tris": 152,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "TV_Unit": {
+   "file": "models/TV_Unit.glb",
+   "cat": "prop",
+   "min": [
+    -0.8,
+    0,
+    -0.22
+   ],
+   "max": [
+    0.8,
+    1.28,
+    0.23
+   ],
+   "tris": 96,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Bed_Double": {
+   "file": "models/Bed_Double.glb",
+   "cat": "prop",
+   "min": [
+    -0.83,
+    0,
+    -1.045
+   ],
+   "max": [
+    0.83,
+    1.05,
+    1.025
+   ],
+   "tris": 260,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Bed_Single": {
+   "file": "models/Bed_Single.glb",
+   "cat": "prop",
+   "min": [
+    -0.505,
+    0,
+    -1.045
+   ],
+   "max": [
+    0.505,
+    1.05,
+    1.025
+   ],
+   "tris": 232,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Wardrobe": {
+   "file": "models/Wardrobe.glb",
+   "cat": "prop",
+   "min": [
+    -0.6,
+    0,
+    -0.3
+   ],
+   "max": [
+    0.6,
+    1.9,
+    0.34
+   ],
+   "tris": 72,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Nightstand": {
+   "file": "models/Nightstand.glb",
+   "cat": "prop",
+   "min": [
+    -0.23,
+    0,
+    -0.2
+   ],
+   "max": [
+    0.23,
+    0.82,
+    0.23
+   ],
+   "tris": 96,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Dresser": {
+   "file": "models/Dresser.glb",
+   "cat": "prop",
+   "min": [
+    -0.6,
+    0,
+    -0.25
+   ],
+   "max": [
+    0.6,
+    0.9,
+    0.28
+   ],
+   "tris": 96,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kitchen_Counter": {
+   "file": "models/Kitchen_Counter.glb",
+   "cat": "prop",
+   "min": [
+    -0.51,
+    0,
+    -0.31
+   ],
+   "max": [
+    0.51,
+    1.09,
+    0.33
+   ],
+   "tris": 116,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kitchen_Sink": {
+   "file": "models/Kitchen_Sink.glb",
+   "cat": "prop",
+   "min": [
+    -0.51,
+    0,
+    -0.31
+   ],
+   "max": [
+    0.51,
+    1.16,
+    0.33
+   ],
+   "tris": 140,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Kitchen_Stove": {
+   "file": "models/Kitchen_Stove.glb",
+   "cat": "prop",
+   "min": [
+    -0.3,
+    0,
+    -0.3
+   ],
+   "max": [
+    0.3,
+    1.05,
+    0.34
+   ],
+   "tris": 172,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Fridge": {
+   "file": "models/Fridge.glb",
+   "cat": "prop",
+   "min": [
+    -0.35,
+    0,
+    -0.35
+   ],
+   "max": [
+    0.35,
+    1.8,
+    0.39
+   ],
+   "tris": 64,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Dining_Table": {
+   "file": "models/Dining_Table.glb",
+   "cat": "prop",
+   "min": [
+    -0.8,
+    0,
+    -0.45
+   ],
+   "max": [
+    0.8,
+    0.83,
+    0.45
+   ],
+   "tris": 192,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Chair": {
+   "file": "models/Chair.glb",
+   "cat": "prop",
+   "min": [
+    -0.23,
+    0,
+    -0.23
+   ],
+   "max": [
+    0.23,
+    0.92,
+    0.23
+   ],
+   "tris": 96,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Bookshelf": {
+   "file": "models/Bookshelf.glb",
+   "cat": "prop",
+   "min": [
+    -0.5,
+    0,
+    -0.18
+   ],
+   "max": [
+    0.5,
+    1.8,
+    0.18
+   ],
+   "tris": 624,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Toilet": {
+   "file": "models/Toilet.glb",
+   "cat": "prop",
+   "min": [
+    -0.2,
+    0,
+    -0.3
+   ],
+   "max": [
+    0.2,
+    0.75,
+    0.28
+   ],
+   "tris": 124,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Bathtub": {
+   "file": "models/Bathtub.glb",
+   "cat": "prop",
+   "min": [
+    -0.39,
+    0,
+    -0.86
+   ],
+   "max": [
+    0.39,
+    0.71,
+    0.86
+   ],
+   "tris": 92,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Bath_Sink": {
+   "file": "models/Bath_Sink.glb",
+   "cat": "prop",
+   "min": [
+    -0.3,
+    0,
+    -0.24
+   ],
+   "max": [
+    0.3,
+    1.45,
+    0.2
+   ],
+   "tris": 100,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Plant_Pot": {
+   "file": "models/Plant_Pot.glb",
+   "cat": "prop",
+   "min": [
+    -0.263,
+    0,
+    -0.247
+   ],
+   "max": [
+    0.258,
+    0.998,
+    0.241
+   ],
+   "tris": 264,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Rug": {
+   "file": "models/Rug.glb",
+   "cat": "prop",
+   "min": [
+    -1,
+    0,
+    -0.7
+   ],
+   "max": [
+    1,
+    0.016,
+    0.7
+   ],
+   "tris": 36,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Floor_Lamp": {
+   "file": "models/Floor_Lamp.glb",
+   "cat": "prop",
+   "min": [
+    -0.22,
+    0,
+    -0.22
+   ],
+   "max": [
+    0.22,
+    1.58,
+    0.22
+   ],
+   "tris": 68,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Filing_Cabinet": {
+   "file": "models/Filing_Cabinet.glb",
+   "cat": "prop",
+   "min": [
+    -0.25,
+    0,
+    -0.3
+   ],
+   "max": [
+    0.25,
+    1.3,
+    0.33
+   ],
+   "tris": 108,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Water_Cooler": {
+   "file": "models/Water_Cooler.glb",
+   "cat": "prop",
+   "min": [
+    -0.17,
+    0,
+    -0.17
+   ],
+   "max": [
+    0.17,
+    1.39,
+    0.18
+   ],
+   "tris": 88,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Pallet": {
+   "file": "models/Pallet.glb",
+   "cat": "prop",
+   "min": [
+    -0.6,
+    0,
+    -0.52
+   ],
+   "max": [
+    0.6,
+    0.13,
+    0.5
+   ],
+   "tris": 108,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Pallet_Boxes": {
+   "file": "models/Pallet_Boxes.glb",
+   "cat": "prop",
+   "min": [
+    -0.6,
+    0,
+    -0.5
+   ],
+   "max": [
+    0.6,
+    0.883,
+    0.5
+   ],
+   "tris": 192,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Lab_Table": {
+   "file": "models/Lab_Table.glb",
+   "cat": "prop",
+   "min": [
+    -0.9,
+    0,
+    -0.4
+   ],
+   "max": [
+    0.9,
+    1.09,
+    0.4
+   ],
+   "tris": 288,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Chem_Barrel": {
+   "file": "models/Chem_Barrel.glb",
+   "cat": "prop",
+   "min": [
+    -0.295,
+    0,
+    -0.281
+   ],
+   "max": [
+    0.295,
+    0.93,
+    0.281
+   ],
+   "tris": 128,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Evidence_Cash": {
+   "file": "models/Evidence_Cash.glb",
+   "cat": "prop",
+   "min": [
+    -0.18,
+    0,
+    -0.102
+   ],
+   "max": [
+    0.18,
+    0.152,
+    0.102
+   ],
+   "tris": 144,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Evidence_Drugs": {
+   "file": "models/Evidence_Drugs.glb",
+   "cat": "prop",
+   "min": [
+    -0.32,
+    0,
+    -0.25
+   ],
+   "max": [
+    0.32,
+    0.242,
+    0.25
+   ],
+   "tris": 292,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Evidence_Laptop": {
+   "file": "models/Evidence_Laptop.glb",
+   "cat": "prop",
+   "min": [
+    -0.17,
+    0,
+    -0.177
+   ],
+   "max": [
+    0.17,
+    0.252,
+    0.12
+   ],
+   "tris": 48,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Breach_Charge": {
+   "file": "models/Breach_Charge.glb",
+   "cat": "prop",
+   "min": [
+    -0.06,
+    0.15,
+    -0.02
+   ],
+   "max": [
+    0.06,
+    1.05,
+    0.04
+   ],
+   "tris": 36,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Bomb_IED": {
+   "file": "models/Bomb_IED.glb",
+   "cat": "prop",
+   "min": [
+    -0.25,
+    0,
+    -0.17
+   ],
+   "max": [
+    0.25,
+    0.27,
+    0.17
+   ],
+   "tris": 296,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Door_Debris": {
+   "file": "models/Door_Debris.glb",
+   "cat": "prop",
+   "min": [
+    -0.547,
+    0,
+    -0.401
+   ],
+   "max": [
+    0.506,
+    0.12,
+    0.53
+   ],
+   "tris": 60,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "SWAT_Operator": {
+   "file": "models/SWAT_Operator.glb",
+   "cat": "character",
+   "min": [
+    -0.894,
+    0,
+    -0.21
+   ],
+   "max": [
+    0.894,
+    1.867,
+    0.232
+   ],
+   "tris": 2996,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "SWAT_Operator_Urban": {
+   "file": "models/SWAT_Operator_Urban.glb",
+   "cat": "character",
+   "min": [
+    -0.894,
+    0,
+    -0.165
+   ],
+   "max": [
+    0.894,
+    1.845,
+    0.232
+   ],
+   "tris": 2930,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "SWAT_Commander": {
+   "file": "models/SWAT_Commander.glb",
+   "cat": "character",
+   "min": [
+    -0.894,
+    0,
+    -0.15
+   ],
+   "max": [
+    0.894,
+    1.834,
+    0.232
+   ],
+   "tris": 2404,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Suspect_Hoodie": {
+   "file": "models/Suspect_Hoodie.glb",
+   "cat": "character",
+   "min": [
+    -0.861,
+    0,
+    -0.135
+   ],
+   "max": [
+    0.861,
+    1.89,
+    0.18
+   ],
+   "tris": 780,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Suspect_Thug": {
+   "file": "models/Suspect_Thug.glb",
+   "cat": "character",
+   "min": [
+    -0.861,
+    0,
+    -0.122
+   ],
+   "max": [
+    0.861,
+    1.87,
+    0.22
+   ],
+   "tris": 836,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Suspect_Boss": {
+   "file": "models/Suspect_Boss.glb",
+   "cat": "character",
+   "min": [
+    -0.861,
+    0,
+    -0.124
+   ],
+   "max": [
+    0.861,
+    1.86,
+    0.18
+   ],
+   "tris": 872,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Suspect_Masked": {
+   "file": "models/Suspect_Masked.glb",
+   "cat": "character",
+   "min": [
+    -0.861,
+    0,
+    -0.108
+   ],
+   "max": [
+    0.861,
+    1.83,
+    0.18
+   ],
+   "tris": 672,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Civilian_Man": {
+   "file": "models/Civilian_Man.glb",
+   "cat": "character",
+   "min": [
+    -0.861,
+    0,
+    -0.124
+   ],
+   "max": [
+    0.861,
+    1.86,
+    0.18
+   ],
+   "tris": 784,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Civilian_Woman": {
+   "file": "models/Civilian_Woman.glb",
+   "cat": "character",
+   "min": [
+    -0.861,
+    0,
+    -0.125
+   ],
+   "max": [
+    0.861,
+    1.86,
+    0.18
+   ],
+   "tris": 796,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Civilian_Elder": {
+   "file": "models/Civilian_Elder.glb",
+   "cat": "character",
+   "min": [
+    -0.861,
+    0,
+    -0.124
+   ],
+   "max": [
+    0.861,
+    1.86,
+    0.18
+   ],
+   "tris": 832,
+   "skinned": true,
+   "palette": "swat"
+  },
+  "Gear_Flashbang": {
+   "file": "models/Gear_Flashbang.glb",
+   "cat": "gear",
+   "min": [
+    -0.023,
+    0,
+    -0.024
+   ],
+   "max": [
+    0.033,
+    0.128,
+    0.024
+   ],
+   "tris": 324,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Gear_Handcuffs": {
+   "file": "models/Gear_Handcuffs.glb",
+   "cat": "gear",
+   "min": [
+    -0.096,
+    0,
+    -0.036
+   ],
+   "max": [
+    0.096,
+    0.013,
+    0.036
+   ],
+   "tris": 344,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Weapon_Taser": {
+   "file": "models/Weapon_Taser.glb",
+   "cat": "weapon",
+   "min": [
+    -0.02,
+    -0.051,
+    -0.034
+   ],
+   "max": [
+    0.02,
+    0.096,
+    0.152
+   ],
+   "tris": 308,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Vehicle_SWAT_Van": {
+   "file": "models/Vehicle_SWAT_Van.glb",
+   "cat": "vehicle",
+   "min": [
+    -1.38,
+    0.014,
+    -3.304
+   ],
+   "max": [
+    1.38,
+    3.67,
+    3.432
+   ],
+   "tris": 3310,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Vehicle_Armored_Truck": {
+   "file": "models/Vehicle_Armored_Truck.glb",
+   "cat": "vehicle",
+   "min": [
+    -1.48,
+    0.017,
+    -3.324
+   ],
+   "max": [
+    1.48,
+    3.78,
+    3.72
+   ],
+   "tris": 3480,
+   "skinned": false,
+   "palette": "swat"
+  },
+  "Vehicle_Patrol_SUV": {
+   "file": "models/Vehicle_Patrol_SUV.glb",
+   "cat": "vehicle",
+   "min": [
+    -1.1,
+    0.013,
+    -2.618
+   ],
+   "max": [
+    1.1,
+    2.39,
+    2.792
+   ],
+   "tris": 2331,
+   "skinned": false,
+   "palette": "swat"
   }
  },
  "audio": {
@@ -2192,9 +3457,13 @@
    "brk_metal": 3,
    "brk_wood": 2,
    "rubble": 4,
-   "settle": 2
-  }
+   "settle": 2,
+   "door_hit": 4,
+   "breach": 1
+  },
+  "voice": {}
  },
+ "swatAnims": "anims/swat_anims.glb",
  "destruct": "destruct/destruct.json",
  "viewmodels": {
   "Weapon_AT_Launcher": "viewmodels/Weapon_AT_Launcher.glb",
@@ -2207,6 +3476,7 @@
   "Weapon_RPG": "viewmodels/Weapon_RPG.glb",
   "Weapon_SMG": "viewmodels/Weapon_SMG.glb",
   "Weapon_Shotgun": "viewmodels/Weapon_Shotgun.glb",
-  "Weapon_Sniper_Rifle": "viewmodels/Weapon_Sniper_Rifle.glb"
+  "Weapon_Sniper_Rifle": "viewmodels/Weapon_Sniper_Rifle.glb",
+  "Weapon_Taser": "viewmodels/Weapon_Taser.glb"
  }
 }
